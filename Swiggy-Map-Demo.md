@@ -1,0 +1,1 @@
+Mock of Swiggy app Address module and implimentation of getting lollipop map dragger icon exaclty at your current locaction. how to scoll map rather than dragging icon to change the address
